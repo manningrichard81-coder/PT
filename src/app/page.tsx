@@ -23,8 +23,11 @@ export default function Home() {
             breathing and fitness testing tools to any order. Change or cancel any time.
           </p>
           <div className="hero-cta">
-            <Link href="/protocols" className="btn">
-              Find your protocol
+            <Link href="/wizard" className="btn">
+              Take the 60-second quiz
+            </Link>
+            <Link href="/protocols" className="btn btn-ghost">
+              Browse protocols
             </Link>
             <Link href="/build" className="btn btn-ghost">
               Build your own stack

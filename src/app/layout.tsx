@@ -50,6 +50,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 IRON PROTOCOL
               </Link>
               <nav>
+                <Link href="/wizard">Find my stack</Link>
                 <Link href="/protocols">Protocols</Link>
                 <Link href="/build">Build your stack</Link>
                 <Link href="/shop">Shop</Link>
