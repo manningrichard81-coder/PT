@@ -190,3 +190,15 @@ button.plus { width: 2.6rem; height: 2.6rem; background: var(--accent); color: v
 .popup .code { font: 400 2.4rem/1 Anton, Impact, sans-serif; color: var(--accent); letter-spacing: .08em; }
 .popup-x { position: absolute; top: .6rem; right: .6rem; width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 2px solid var(--accent); background: #000; color: #fff; font-size: 1.4rem; cursor: pointer; z-index: 2; }
 @media (max-width: 700px) { .popup { grid-template-columns: 1fr; } .popup-art { min-height: 160px; } }
+
+/* auth forms */
+.auth { max-width: 460px; }
+.form { display: grid; gap: 1rem; margin: 1.5rem 0; }
+.form label { display: grid; gap: .35rem; font-weight: 600; font-size: .92rem; }
+.form input { padding: .8rem .9rem; font-size: 1rem; border-radius: 6px; border: 1px solid var(--line); background: var(--panel-2); color: var(--text); }
+.form input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.auth a, .acct a.u { text-decoration: underline; text-underline-offset: 3px; }
+.acct-grid { display: grid; grid-template-columns: 1fr 340px; gap: 2rem; align-items: start; }
+@media (max-width: 900px) { .acct-grid { grid-template-columns: 1fr; } }
+.order { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 1rem 1.2rem; margin-bottom: .8rem; }
+.order-head { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: .4rem; }

@@ -41,3 +41,14 @@ Every push to a branch gets its own preview URL in Vercel > Deployments. Functio
 ## SEO
 Per-page titles/descriptions, canonical URLs, Open Graph, `sitemap.xml`, `robots.txt`, schema.org
 Product/Offer/Breadcrumb/OnlineStore JSON-LD, and a Google Merchant Center feed at `/feeds/google.xml`.
+
+## Customer accounts (email + password)
+Uses Supabase Auth (free tier, choose the Sydney region). Orders and subscriptions stay in Stripe; each account is linked to a Stripe customer, so order history and reorder come straight from Stripe.
+
+1. supabase.com > New project > Region: Sydney (ap-southeast-2).
+2. SQL Editor > run `supabase/schema.sql`.
+3. Authentication > URL Configuration: Site URL = your site; add `https://*-rich-16d3.vercel.app/**` and your domain + `/**` to Redirect URLs.
+4. Authentication > Emails: set up custom SMTP (e.g. Resend) before launch; Supabase's built-in sender only allows a few emails an hour.
+5. Add `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` in Vercel, then redeploy.
+
+Without these variables the site falls back to guest checkout and the Stripe portal sign-in.

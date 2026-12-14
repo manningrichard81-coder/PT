@@ -1,6 +1,9 @@
 import "server-only";
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { cookies } from "next/headers";
+import { ensureStripeCustomer } from "./customer";
+import { authReady } from "./supabase/env";
+import { currentUser } from "./supabase/server";
 
 // The account cookie holds the Stripe customer id, signed so it can't be forged.
 // It is set after a completed checkout on this device.
@@ -20,7 +23,13 @@ export function verifyAccountCookie(value: string | undefined): string | null {
   const b = Buffer.from(sign(id));
   return a.length === b.length && timingSafeEqual(a, b) ? id : null;
 }
-export async function currentCustomerId() {
+// With accounts switched on (Supabase), the logged-in user's linked Stripe
+// customer wins. Without them, fall back to the device cookie set after checkout.
+export async function currentCustomerId(): Promise<string | null> {
+  if (authReady()) {
+    const user = await currentUser();
+    return user ? ensureStripeCustomer(user, { create: false }) : null;
+  }
   return verifyAccountCookie((await cookies()).get(COOKIE)?.value);
 }
 export const ACCOUNT_COOKIE = COOKIE;
