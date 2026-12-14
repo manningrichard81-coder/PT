@@ -1,0 +1,968 @@
+{
+  "store": "Iron Protocol",
+  "currency": "AUD",
+  "prices_include_gst": true,
+  "generated": "2026-12-14",
+  "pricing_rules": {
+    "one_off": "list price",
+    "monthly_subscription": "10% off list, billed and shipped every month, cancel anytime",
+    "three_month_upfront": "20% off list, 3 months billed once; ships as one box or monthly (site choice)",
+    "bundles_monthly": "15% off the items' combined list price",
+    "bundles_3_month_upfront": "25% off, billed once for 3 months",
+    "build_your_own": "3+ subscribable items = 10% extra off the subscription price (stacks to max 25%)",
+    "free_shipping_threshold_aud": 99,
+    "add_ons": "Tools can be added to any subscription; consumables (mouth tape, nasal strips) recur, hardware ships once"
+  },
+  "compliance_key": {
+    "food": "Sold as a formulated supplementary sports food (FSANZ Standard 2.9.4); no therapeutic claims",
+    "tga": "Likely a TGA listed medicine: sell only an AUST L product from a sponsor, or drop",
+    "check": "Formulation must be checked against food vs medicine rules (caffeine dose)",
+    "device-check": "May be a medical device: sell only ARTG-included products and avoid medical claims",
+    "none": "General goods"
+  },
+  "products": [
+    {
+      "sku": "IP-CRE-150",
+      "name": "Creatine Monohydrate 30-Day Pouch",
+      "category": "Supplements",
+      "subcategory": "Creatine",
+      "size": "150 g",
+      "servings": 30,
+      "description": "Micronised creatine monohydrate, 5 g a day, unflavoured.",
+      "price_aud": 25.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 22.95,
+      "price_aud_3_month_upfront": 61.95,
+      "sports": [
+        "all"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-CRE-500",
+      "name": "Creatine Monohydrate Tub",
+      "category": "Supplements",
+      "subcategory": "Creatine",
+      "size": "500 g",
+      "servings": 100,
+      "description": "Same creatine in a 100-serve tub for 3-month plans.",
+      "price_aud": 49.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 44.95,
+      "price_aud_3_month_upfront": 119.95,
+      "sports": [
+        "all"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-CRE-GUM",
+      "name": "Creatine Chews",
+      "category": "Supplements",
+      "subcategory": "Creatine",
+      "size": "60 chews",
+      "servings": 30,
+      "description": "2 chews = 3 g creatine; for people who hate powders.",
+      "price_aud": 44.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 39.95,
+      "price_aud_3_month_upfront": 107.95,
+      "sports": [
+        "all"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-EAA-300",
+      "name": "Essential Amino Acids (EAA)",
+      "category": "Supplements",
+      "subcategory": "Amino acids",
+      "size": "330 g",
+      "servings": 30,
+      "description": "All 9 EAAs with 2.5 g leucine per serve. Flavours: watermelon, lemon-lime.",
+      "price_aud": 59.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 53.95,
+      "price_aud_3_month_upfront": 143.95,
+      "sports": [
+        "strength",
+        "hybrid",
+        "combat"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-BCAA-300",
+      "name": "BCAA 2:1:1",
+      "category": "Supplements",
+      "subcategory": "Amino acids",
+      "size": "300 g",
+      "servings": 30,
+      "description": "Leucine, isoleucine, valine for intra-workout.",
+      "price_aud": 44.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 39.95,
+      "price_aud_3_month_upfront": 107.95,
+      "sports": [
+        "strength"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-GLU-300",
+      "name": "L-Glutamine",
+      "category": "Supplements",
+      "subcategory": "Amino acids",
+      "size": "300 g",
+      "servings": 60,
+      "description": "Unflavoured glutamine, 5 g serve.",
+      "price_aud": 34.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 30.95,
+      "price_aud_3_month_upfront": 83.95,
+      "sports": [
+        "recovery",
+        "combat"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-BAL-200",
+      "name": "Beta-Alanine",
+      "category": "Supplements",
+      "subcategory": "Amino acids",
+      "size": "200 g",
+      "servings": 60,
+      "description": "3.2 g a day for buffering in high-rep and 1-4 min efforts.",
+      "price_aud": 34.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 30.95,
+      "price_aud_3_month_upfront": 83.95,
+      "sports": [
+        "power",
+        "endurance",
+        "hybrid"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-CIT-240",
+      "name": "L-Citrulline Malate 2:1",
+      "category": "Supplements",
+      "subcategory": "Amino acids",
+      "size": "240 g",
+      "servings": 30,
+      "description": "8 g a serve for pump and reps.",
+      "price_aud": 44.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 39.95,
+      "price_aud_3_month_upfront": 107.95,
+      "sports": [
+        "power",
+        "strength"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-TAU-200",
+      "name": "Taurine",
+      "category": "Supplements",
+      "subcategory": "Amino acids",
+      "size": "200 g",
+      "servings": 100,
+      "description": "Unflavoured, mixes into electrolytes.",
+      "price_aud": 24.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 21.95,
+      "price_aud_3_month_upfront": 59.95,
+      "sports": [
+        "endurance"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-WPI-1KG",
+      "name": "Whey Protein Isolate",
+      "category": "Supplements",
+      "subcategory": "Protein",
+      "size": "1 kg",
+      "servings": 33,
+      "description": "27 g protein a serve. Chocolate, vanilla, unflavoured.",
+      "price_aud": 74.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 66.95,
+      "price_aud_3_month_upfront": 179.95,
+      "sports": [
+        "strength",
+        "combat",
+        "hybrid"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-PRE-30",
+      "name": "Iron Pre-Workout (stim)",
+      "category": "Supplements",
+      "subcategory": "Performance",
+      "size": "300 g",
+      "servings": 30,
+      "description": "Citrulline, beta-alanine, caffeine. Caffeine dose must be checked against Standard 2.9.4.",
+      "price_aud": 59.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 53.95,
+      "price_aud_3_month_upfront": 143.95,
+      "sports": [
+        "power",
+        "strength"
+      ],
+      "compliance": "check",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-PUMP-30",
+      "name": "Iron Pump (stim-free)",
+      "category": "Supplements",
+      "subcategory": "Performance",
+      "size": "300 g",
+      "servings": 30,
+      "description": "Citrulline, glycerol, nitrates, no caffeine.",
+      "price_aud": 54.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 48.95,
+      "price_aud_3_month_upfront": 131.95,
+      "sports": [
+        "strength"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-BEET-300",
+      "name": "Beetroot Nitrate Powder",
+      "category": "Supplements",
+      "subcategory": "Performance",
+      "size": "300 g",
+      "servings": 30,
+      "description": "400 mg nitrate a serve for endurance work.",
+      "price_aud": 44.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 39.95,
+      "price_aud_3_month_upfront": 107.95,
+      "sports": [
+        "endurance",
+        "hybrid"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-ELE-30",
+      "name": "Electrolyte Hydration Sachets",
+      "category": "Supplements",
+      "subcategory": "Hydration",
+      "size": "30 sachets",
+      "servings": 30,
+      "description": "1000 mg sodium, potassium, magnesium; low sugar.",
+      "price_aud": 39.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 35.95,
+      "price_aud_3_month_upfront": 95.95,
+      "sports": [
+        "endurance",
+        "hybrid",
+        "combat"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-CARB-1KG",
+      "name": "Cluster Dextrin Carb Fuel",
+      "category": "Supplements",
+      "subcategory": "Endurance fuel",
+      "size": "1 kg",
+      "servings": 20,
+      "description": "Highly branched cyclic dextrin, 50 g a serve.",
+      "price_aud": 49.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 44.95,
+      "price_aud_3_month_upfront": 119.95,
+      "sports": [
+        "endurance"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-GEL-12",
+      "name": "Energy Gels 12-pack",
+      "category": "Supplements",
+      "subcategory": "Endurance fuel",
+      "size": "12 x 40 g",
+      "servings": 12,
+      "description": "25 g carbs, optional 75 mg caffeine.",
+      "price_aud": 35.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 31.95,
+      "price_aud_3_month_upfront": 85.95,
+      "sports": [
+        "endurance"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-COL-300",
+      "name": "Collagen Peptides",
+      "category": "Supplements",
+      "subcategory": "Recovery",
+      "size": "300 g",
+      "servings": 30,
+      "description": "10 g hydrolysed collagen a serve for joints and tendons (no therapeutic claims).",
+      "price_aud": 44.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 39.95,
+      "price_aud_3_month_upfront": 107.95,
+      "sports": [
+        "combat",
+        "endurance",
+        "recovery"
+      ],
+      "compliance": "food",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-MAG-120",
+      "name": "Magnesium Glycinate",
+      "category": "Supplements",
+      "subcategory": "Recovery",
+      "size": "120 caps",
+      "servings": 60,
+      "description": "Capsules are likely a TGA listed medicine (needs AUST L) or must be sourced from a brand that holds one.",
+      "price_aud": 34.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 30.95,
+      "price_aud_3_month_upfront": 83.95,
+      "sports": [
+        "recovery",
+        "all"
+      ],
+      "compliance": "tga",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-OMG-120",
+      "name": "Omega-3 Fish Oil",
+      "category": "Supplements",
+      "subcategory": "Recovery",
+      "size": "120 softgels",
+      "servings": 60,
+      "description": "Likely TGA listed medicine; sell an AUST L-listed product.",
+      "price_aud": 34.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 30.95,
+      "price_aud_3_month_upfront": 83.95,
+      "sports": [
+        "recovery",
+        "all"
+      ],
+      "compliance": "tga",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-D3K2-60",
+      "name": "Vitamin D3 + K2",
+      "category": "Supplements",
+      "subcategory": "Wellness",
+      "size": "60 caps",
+      "servings": 60,
+      "description": "Likely TGA listed medicine; sell an AUST L-listed product.",
+      "price_aud": 24.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 21.95,
+      "price_aud_3_month_upfront": 59.95,
+      "sports": [
+        "all"
+      ],
+      "compliance": "tga",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-ASH-60",
+      "name": "Ashwagandha (KSM-66)",
+      "category": "Supplements",
+      "subcategory": "Wellness",
+      "size": "60 caps",
+      "servings": 30,
+      "description": "Withania is a TGA listed medicine ingredient; needs AUST L and careful claims.",
+      "price_aud": 39.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 35.95,
+      "price_aud_3_month_upfront": 95.95,
+      "sports": [
+        "recovery"
+      ],
+      "compliance": "tga",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-MTP-30",
+      "name": "Iron Breath Mouth Tape",
+      "category": "Tools",
+      "subcategory": "Breathing and sleep",
+      "size": "30 strips",
+      "servings": 30,
+      "description": "Hypoallergenic sleep mouth tape. Avoid medical claims (snoring, sleep apnoea).",
+      "price_aud": 19.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 17.95,
+      "price_aud_3_month_upfront": 47.95,
+      "sports": [
+        "recovery",
+        "all"
+      ],
+      "compliance": "device-check",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-MTP-90",
+      "name": "Iron Breath Mouth Tape 3-Month",
+      "category": "Tools",
+      "subcategory": "Breathing and sleep",
+      "size": "90 strips",
+      "servings": 90,
+      "description": "90-night pack.",
+      "price_aud": 49.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 44.95,
+      "price_aud_3_month_upfront": 119.95,
+      "sports": [
+        "recovery",
+        "all"
+      ],
+      "compliance": "device-check",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-NAS-30",
+      "name": "Nasal Dilator Strips",
+      "category": "Tools",
+      "subcategory": "Breathing and sleep",
+      "size": "30 strips",
+      "servings": 30,
+      "description": "Nasal strips are commonly ARTG-listed devices; source an ARTG-included product.",
+      "price_aud": 24.95,
+      "subscribable": true,
+      "price_aud_monthly_sub": 21.95,
+      "price_aud_3_month_upfront": 59.95,
+      "sports": [
+        "endurance",
+        "recovery"
+      ],
+      "compliance": "device-check",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-NCL-1",
+      "name": "Reusable Nasal Dilator Clip",
+      "category": "Tools",
+      "subcategory": "Breathing and sleep",
+      "size": "1 unit + 4 sizes",
+      "servings": null,
+      "description": "Reusable internal dilator for training and sleep.",
+      "price_aud": 34.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "endurance",
+        "recovery"
+      ],
+      "compliance": "device-check",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-IMT-1",
+      "name": "Breath Trainer (inspiratory muscle trainer)",
+      "category": "Tools",
+      "subcategory": "Breathing and sleep",
+      "size": "1 unit",
+      "servings": null,
+      "description": "Adjustable resistance breathing trainer.",
+      "price_aud": 89.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "endurance",
+        "combat"
+      ],
+      "compliance": "device-check",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-EYE-1",
+      "name": "Contoured Sleep Mask",
+      "category": "Tools",
+      "subcategory": "Breathing and sleep",
+      "size": "1 unit",
+      "servings": null,
+      "description": "Blackout mask, pairs with mouth tape.",
+      "price_aud": 24.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "recovery"
+      ],
+      "compliance": "none",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-HRM-1",
+      "name": "Chest Strap Heart Rate Monitor",
+      "category": "Tools",
+      "subcategory": "Fitness testing",
+      "size": "1 unit",
+      "servings": null,
+      "description": "Bluetooth and ANT+ for zone 2 and VO2 work.",
+      "price_aud": 89.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "endurance",
+        "hybrid"
+      ],
+      "compliance": "none",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-SKF-1",
+      "name": "Body Fat Skinfold Calipers",
+      "category": "Tools",
+      "subcategory": "Fitness testing",
+      "size": "1 unit + guide",
+      "servings": null,
+      "description": "With a 7-site testing guide.",
+      "price_aud": 24.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "strength"
+      ],
+      "compliance": "none",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-TAPE-1",
+      "name": "Body Measuring Tape",
+      "category": "Tools",
+      "subcategory": "Fitness testing",
+      "size": "1 unit",
+      "servings": null,
+      "description": "Self-locking tape for arms, waist, chest.",
+      "price_aud": 12.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "strength"
+      ],
+      "compliance": "none",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-GRIP-1",
+      "name": "Digital Hand Grip Dynamometer",
+      "category": "Tools",
+      "subcategory": "Fitness testing",
+      "size": "1 unit",
+      "servings": null,
+      "description": "Grip strength test, up to 90 kg.",
+      "price_aud": 69.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "strength",
+        "combat"
+      ],
+      "compliance": "none",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-SCALE-1",
+      "name": "Smart Body Composition Scale",
+      "category": "Tools",
+      "subcategory": "Fitness testing",
+      "size": "1 unit",
+      "servings": null,
+      "description": "Weight and estimated body fat with app sync.",
+      "price_aud": 99.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "all"
+      ],
+      "compliance": "none",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-SPO2-1",
+      "name": "Fingertip Pulse Oximeter",
+      "category": "Tools",
+      "subcategory": "Fitness testing",
+      "size": "1 unit",
+      "servings": null,
+      "description": "Medical device; must be ARTG-included to sell in Australia.",
+      "price_aud": 39.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "endurance"
+      ],
+      "compliance": "device-check",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-HYD-30",
+      "name": "Sweat Test Patches",
+      "category": "Tools",
+      "subcategory": "Fitness testing",
+      "size": "2 patches",
+      "servings": null,
+      "description": "Measure sweat rate and sodium loss to tune electrolytes. Supplier to confirm.",
+      "price_aud": 39.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "endurance"
+      ],
+      "compliance": "device-check",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-TEST-KIT",
+      "name": "Iron Protocol Baseline Test Kit",
+      "category": "Tools",
+      "subcategory": "Fitness testing",
+      "size": "kit",
+      "servings": null,
+      "description": "Calipers, tape, grip dynamometer and a printed 6-week retest plan.",
+      "price_aud": 129.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "all"
+      ],
+      "compliance": "none",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-SHK-1",
+      "name": "Iron Protocol Shaker 700 ml",
+      "category": "Tools",
+      "subcategory": "Training gear",
+      "size": "1 unit",
+      "servings": null,
+      "description": "Leak-proof shaker with powder compartment.",
+      "price_aud": 14.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "all"
+      ],
+      "compliance": "none",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-BAND-1",
+      "name": "Resistance Band Set",
+      "category": "Tools",
+      "subcategory": "Training gear",
+      "size": "5 bands",
+      "servings": null,
+      "description": "Warm-up and mobility bands.",
+      "price_aud": 39.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "all"
+      ],
+      "compliance": "none",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-BALL-1",
+      "name": "Lacrosse Massage Ball",
+      "category": "Tools",
+      "subcategory": "Training gear",
+      "size": "2 balls",
+      "servings": null,
+      "description": "Trigger-point release.",
+      "price_aud": 14.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "recovery"
+      ],
+      "compliance": "none",
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-PILL-1",
+      "name": "Weekly Supplement Organiser",
+      "category": "Tools",
+      "subcategory": "Training gear",
+      "size": "1 unit",
+      "servings": null,
+      "description": "AM/PM 7-day case.",
+      "price_aud": 12.95,
+      "subscribable": false,
+      "price_aud_monthly_sub": null,
+      "price_aud_3_month_upfront": null,
+      "sports": [
+        "all"
+      ],
+      "compliance": "none",
+      "price_is_estimate": true
+    }
+  ],
+  "bundles": [
+    {
+      "sku": "IP-BUN-SIZE",
+      "name": "Size Protocol",
+      "sport": "Bodybuilding and hypertrophy",
+      "description": "Build muscle: creatine, EAAs, isolate, magnesium for sleep.",
+      "items": [
+        {
+          "sku": "IP-CRE-150",
+          "qty": 1
+        },
+        {
+          "sku": "IP-EAA-300",
+          "qty": 1
+        },
+        {
+          "sku": "IP-WPI-1KG",
+          "qty": 1
+        },
+        {
+          "sku": "IP-MAG-120",
+          "qty": 1
+        }
+      ],
+      "value_aud": 195.8,
+      "price_aud_monthly_sub": 165.95,
+      "price_aud_3_month_upfront": 440.95,
+      "suggested_add_ons": [
+        "IP-MTP-30",
+        "IP-TEST-KIT"
+      ],
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-BUN-POWER",
+      "name": "Power Protocol",
+      "sport": "Powerlifting and strength",
+      "description": "Heavy singles and top sets: creatine, beta-alanine, pre-workout, citrulline.",
+      "items": [
+        {
+          "sku": "IP-CRE-150",
+          "qty": 1
+        },
+        {
+          "sku": "IP-BAL-200",
+          "qty": 1
+        },
+        {
+          "sku": "IP-PRE-30",
+          "qty": 1
+        },
+        {
+          "sku": "IP-CIT-240",
+          "qty": 1
+        }
+      ],
+      "value_aud": 165.8,
+      "price_aud_monthly_sub": 140.95,
+      "price_aud_3_month_upfront": 372.95,
+      "suggested_add_ons": [
+        "IP-MTP-30",
+        "IP-TEST-KIT"
+      ],
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-BUN-ENDURE",
+      "name": "Endurance Protocol",
+      "sport": "Running, cycling, triathlon",
+      "description": "Fuel, hydration and nitrates for long sessions.",
+      "items": [
+        {
+          "sku": "IP-ELE-30",
+          "qty": 1
+        },
+        {
+          "sku": "IP-CARB-1KG",
+          "qty": 1
+        },
+        {
+          "sku": "IP-BEET-300",
+          "qty": 1
+        },
+        {
+          "sku": "IP-BAL-200",
+          "qty": 1
+        }
+      ],
+      "value_aud": 169.8,
+      "price_aud_monthly_sub": 143.95,
+      "price_aud_3_month_upfront": 381.95,
+      "suggested_add_ons": [
+        "IP-MTP-30",
+        "IP-TEST-KIT"
+      ],
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-BUN-HYBRID",
+      "name": "Hybrid Protocol",
+      "sport": "Hyrox, CrossFit, hybrid training",
+      "description": "Lift heavy and run far in the same week.",
+      "items": [
+        {
+          "sku": "IP-CRE-150",
+          "qty": 1
+        },
+        {
+          "sku": "IP-EAA-300",
+          "qty": 1
+        },
+        {
+          "sku": "IP-ELE-30",
+          "qty": 1
+        },
+        {
+          "sku": "IP-BAL-200",
+          "qty": 1
+        }
+      ],
+      "value_aud": 160.8,
+      "price_aud_monthly_sub": 136.95,
+      "price_aud_3_month_upfront": 361.95,
+      "suggested_add_ons": [
+        "IP-MTP-30",
+        "IP-TEST-KIT"
+      ],
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-BUN-FIGHT",
+      "name": "Fight Protocol",
+      "sport": "MMA, BJJ, boxing, rugby",
+      "description": "Strength, hydration and joint support for contact sport.",
+      "items": [
+        {
+          "sku": "IP-CRE-150",
+          "qty": 1
+        },
+        {
+          "sku": "IP-EAA-300",
+          "qty": 1
+        },
+        {
+          "sku": "IP-ELE-30",
+          "qty": 1
+        },
+        {
+          "sku": "IP-COL-300",
+          "qty": 1
+        }
+      ],
+      "value_aud": 170.8,
+      "price_aud_monthly_sub": 144.95,
+      "price_aud_3_month_upfront": 383.95,
+      "suggested_add_ons": [
+        "IP-MTP-30",
+        "IP-TEST-KIT"
+      ],
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-BUN-RECOVER",
+      "name": "Recovery and Sleep Protocol",
+      "sport": "Any sport, recovery focus",
+      "description": "Sleep and recovery stack with mouth tape included.",
+      "items": [
+        {
+          "sku": "IP-MAG-120",
+          "qty": 1
+        },
+        {
+          "sku": "IP-OMG-120",
+          "qty": 1
+        },
+        {
+          "sku": "IP-GLU-300",
+          "qty": 1
+        },
+        {
+          "sku": "IP-MTP-30",
+          "qty": 1
+        }
+      ],
+      "value_aud": 124.8,
+      "price_aud_monthly_sub": 105.95,
+      "price_aud_3_month_upfront": 280.95,
+      "suggested_add_ons": [
+        "IP-EYE-1",
+        "IP-NAS-30"
+      ],
+      "price_is_estimate": true
+    },
+    {
+      "sku": "IP-BUN-START",
+      "name": "Starter Protocol",
+      "sport": "New lifters",
+      "description": "Creatine and electrolytes. First box adds a free shaker.",
+      "items": [
+        {
+          "sku": "IP-CRE-150",
+          "qty": 1
+        },
+        {
+          "sku": "IP-ELE-30",
+          "qty": 1
+        }
+      ],
+      "value_aud": 65.9,
+      "price_aud_monthly_sub": 55.95,
+      "price_aud_3_month_upfront": 147.95,
+      "suggested_add_ons": [
+        "IP-MTP-30",
+        "IP-TEST-KIT"
+      ],
+      "price_is_estimate": true
+    }
+  ]
+}
