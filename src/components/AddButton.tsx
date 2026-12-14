@@ -9,13 +9,14 @@ export function AddButton({ type, sku, label = "Add to basket", className = "btn
   return (
     <button
       className={className}
+      aria-label={label === "+" ? "Add to basket" : undefined}
       onClick={() => {
         add(type, sku);
         setDone(true);
         setTimeout(() => setDone(false), 1400);
       }}
     >
-      {done ? "Added ✓" : label}
+      {done ? (label === "+" ? "✓" : "Added ✓") : label}
     </button>
   );
 }

@@ -2,6 +2,8 @@ import Link from "next/link";
 import { bundles, products } from "@/data/catalog";
 import { ProtocolCard } from "@/components/ProtocolCard";
 import { ProductCard } from "@/components/ProductCard";
+import { GoalTiles } from "@/components/GoalTiles";
+import { Faq } from "@/components/Faq";
 
 const featured = ["IP-CRE-500", "IP-EAA-300", "IP-ELE-30", "IP-MTP-30", "IP-TEST-KIT", "IP-GRIP-1", "IP-WPI-1KG", "IP-HRM-1"];
 
@@ -59,10 +61,19 @@ export default function Home() {
 
       <section className="section">
         <div className="wrap">
-          <span className="eyebrow">Sport protocols</span>
-          <h2>Pick the protocol for how you train</h2>
-          <p className="muted">Each protocol is a complete stack at 15% off the items bought separately, or 25% off paid 3 months upfront.</p>
-          <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))", marginTop: "1.5rem" }}>
+          <h2 className="display">Shop by goal</h2>
+          <GoalTiles />
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="wrap">
+          <div className="row-head">
+            <h2 className="display">Protocol bundles</h2>
+            <Link href="/protocols" className="view-all">View all</Link>
+          </div>
+          <p className="muted">Complete stacks for your sport. 15% off monthly, 25% off when you pay 3 months upfront.</p>
+          <div className="rail">
             {bundles.map((b) => (
               <ProtocolCard key={b.sku} b={b} />
             ))}
@@ -114,6 +125,11 @@ export default function Home() {
               Shop fitness testing
             </Link>
           </div>
+        </div>
+      </section>
+      <section className="section">
+        <div className="wrap">
+          <Faq />
         </div>
       </section>
     </>

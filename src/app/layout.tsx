@@ -4,6 +4,8 @@ import "./globals.css";
 import { CartProvider } from "@/components/CartProvider";
 import { CartLink } from "@/components/CartLink";
 import { JsonLd } from "@/components/JsonLd";
+import { Announcement } from "@/components/Announcement";
+import { EmailPopup } from "@/components/EmailPopup";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -42,8 +44,15 @@ export const viewport: Viewport = { themeColor: "#0a0a0a" };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-AU">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+        <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+      </head>
       <body>
         <CartProvider>
+          <Announcement />
           <header className="site-header">
             <div className="wrap nav">
               <Link href="/" className="logo">
@@ -89,6 +98,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               dietetic supervision. Prices in AUD and include GST.
             </div>
           </footer>
+          <EmailPopup />
         </CartProvider>
         <JsonLd
           data={{
