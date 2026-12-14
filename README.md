@@ -15,6 +15,8 @@ npm run dev                  # http://localhost:3000
 ```
 
 ## Go live (Vercel, about 15 minutes)
+Every push to a branch gets its own preview URL in Vercel > Deployments. Functions run in Sydney (`vercel.json`).
+
 1. vercel.com > Add New > Project > import this GitHub repo. Framework is detected as Next.js.
 2. Add environment variables (see `.env.example`):
    `STRIPE_SECRET_KEY`, `NEXT_PUBLIC_STRIPE_PORTAL_LOGIN_URL`, `NEXT_PUBLIC_SITE_URL=https://ironprotocol.com.au`.
